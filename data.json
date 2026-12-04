@@ -1,7 +1,7 @@
 {
   "indexPrice": 42043.09,
-  "etfPrice": 9.35,
-  "etf631LPrice": 29.02,
-  "lastUpdated": "2026-12-03 09:20:07",
+  "etfPrice": NaN,
+  "etf631LPrice": NaN,
+  "lastUpdated": "2026-12-04 16:12:06",
   "source": "Yahoo Finance (自動防護機制)"
 }
